@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shop — Citra &amp; Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="css/style.css?v=20261217-final3">
+</head>
+<body data-page="shop">
+<div class="site-shell">
+<header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="images/citra-logo.svg" width="58" height="58" alt="Citra &amp; Co. logo"><span class="brand-name">CITRA<br><em>&amp; CO.</em></span></a><nav class="desktop-nav"><a href="index.html">HOME</a><a class="active" href="shop.html">SHOP</a><a href="shop.html#categories">COLLECTIONS</a><a href="index.html#journal">JOURNAL</a><a href="index.html#crafted">ABOUT</a><a href="studio.html">STUDIO</a></nav><div class="header-actions">
+<a class="visit-link" href="studio.html#booking">BOOK A VISIT</a><button class="bag-trigger" data-open-bag><span class="bag-dot"></span> BAG ( <span class="bag-count">0</span> )</button><button class="mobile-menu-trigger" aria-label="Open navigation" aria-expanded="false">☰</button>
+</div></header><nav class="mobile-nav"><a href="index.html">HOME</a><a class="active" href="shop.html">SHOP</a><a href="#categories">COLLECTIONS</a><a href="index.html#journal">JOURNAL</a><a href="index.html#crafted">ABOUT</a><a href="studio.html">STUDIO</a></nav><main><section class="shop-hero"><div>
+<p class="breadcrumbs">HOME / <span>SHOP</span></p>
+<h1>THE SHOP<br><span>MADE BY HAND</span>
+</h1>
+<p class="body-small">Vases, tableware, candles and dried botanicals — every piece is made in small batches in our Kandy studio.</p>
+<div class="shipping-chip">● FREE SHIPPING OVER $80</div>
+</div>
+<img src="images/shop-still-life.svg" alt="Ceramics and citrus objects"></section><section class="shop-filters" id="categories"><div class="filter-top">
+<div class="category-buttons" id="category-buttons"></div>
+<div class="filter-search">
+<input id="product-search" type="search" placeholder="Search vases, candles..." aria-label="Search products"><label for="product-sort">SORT</label><select id="product-sort"><option value="featured">Featured</option>
+<option value="price-low">Price: Low to High</option>
+<option value="price-high">Price: High to Low</option>
+<option value="rating">Top Rated</option>
+<option value="name">Name: A–Z</option></select>
+</div>
+</div>
+<div class="filter-bottom">
+<label class="price-slider">MAX PRICE <input id="price-filter" type="range" min="0" max="100" value="100"><b id="price-label">$100</b></label><div class="result-meta">
+<label><input id="wishlist-only" type="checkbox"> WISHLIST ONLY ( <span id="wishlist-count">0</span> )</label><span id="result-count">12 OF 12 PIECES</span>
+</div>
+</div></section><section class="catalogue"><div id="products-grid" class="products-grid" aria-live="polite"></div>
+<div class="empty-state hidden" id="empty-state">
+<h2>No pieces found</h2>
+<p>Try searching for something else or clear your filters.</p>
+<button id="clear-filters" class="btn-orange">CLEAR FILTERS</button>
+</div></section><section class="shop-banner"><div>
+<small>STUDIO SECONDS</small><h2>LITTLE FLAWS, LOWER PRICES</h2>
+<p>Pieces with tiny glaze marks are sold at the studio for up to 40% off. Book a visit to browse them in person.</p>
+<a href="studio.html#booking" class="btn-white">BOOK A VISIT</a>
+</div>
+<img src="images/orange-fruit.svg" alt="Fresh orange"></section></main><footer class="site-footer"><span>© <span class="current-year"></span> CITRA &amp; CO. — HANDMADE WITH WARMTH</span><div>
+<a href="index.html">HOME</a><a href="studio.html">STUDIO</a><a href="https://instagram.com" target="_blank" rel="noopener">INSTAGRAM</a><a href="#">PRIVACY</a>
+</div></footer>
+</div>
+<div id="shared-overlays"></div>
+<div class="modal-backdrop" id="quickview-backdrop" hidden><div class="quickview-modal" role="dialog" aria-modal="true" aria-label="Product details">
+<button id="quickview-close" class="modal-close" aria-label="Close">×</button><div class="quickview-image"><img id="quickview-image" src="images/amber-bud-vase.svg" alt="Product"></div>
+<div class="quickview-content">
+<div class="flex justify-between items-center">
+<span id="quickview-category" class="eyebrow">VASES</span><span class="rating" id="quickview-rating">★ 4.9</span>
+</div>
+<h2 id="quickview-name">AMBER BUD VASE</h2>
+<div class="quickview-price" id="quickview-price">$48</div>
+<p id="quickview-description"></p>
+<div class="quickview-facts">
+<div>
+<small>SIZE</small><span id="quickview-size"></span>
+</div>
+<div>
+<small>MATERIAL</small><span id="quickview-material"></span>
+</div>
+</div>
+<div class="quickview-actions">
+<div class="quantity-control">
+<button id="quickview-minus" aria-label="Decrease quantity">−</button><span id="quickview-quantity">1</span><button id="quickview-plus" aria-label="Increase quantity">+</button>
+</div>
+<button id="quickview-add" class="btn-orange">ADD — $48</button><button id="quickview-heart" class="heart-btn" aria-label="Toggle wishlist">♡</button>
+</div>
+</div>
+</div></div>
+<button id="back-to-top" aria-label="Back to top">↑</button><div id="toast-stack" aria-live="polite"></div>
+<script defer src="js/shared.js?v=20261217-final3"></script><script defer src="js/shop.js?v=20261217-final3"></script>
+</body>
+</html>
